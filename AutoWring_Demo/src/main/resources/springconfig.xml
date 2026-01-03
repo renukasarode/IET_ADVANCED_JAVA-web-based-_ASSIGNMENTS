@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+  http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+  http://www.springframework.org/schema/context
+https://www.springframework.org/schema/context/spring-context.xsd">
+
+<bean id="f1" class="com.demo.beans.Faculty">
+<property name="fid" value="11"></property>
+<property name="fName" value="rtrt"></property>
+<property name="SpecSkill" ref="ski"></property>
+<property name="add" ref="add1"></property>
+</bean>
+
+<bean id="ski" class="com.demo.beans.Skill">
+<property name="skillId" value="1"></property>
+<property name="skillName" value="coding"></property>
+<property name="experience" value="4"></property>
+</bean>
+
+
+<bean id="add1" class="com.demo.beans.Address">
+<property name="street" value="s.b.road"></property>
+<property name="city" value="pune"></property>
+<property name="pincode" value="456533"></property>
+</bean>
+
+</beans>
